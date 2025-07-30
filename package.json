@@ -1,0 +1,48 @@
+{
+  "name": "nbta-mcp-server",
+  "version": "3.1.0",
+  "description": "Complete MCP server for NBTA e-commerce API - 100% API coverage with enterprise features including loyalty, rewards, wallet, and influencer systems",
+  "main": "mcpServer.js",
+  "type": "module",
+  "scripts": {
+    "start": "node mcpServer.js",
+    "start:sse": "node mcpServer.js --sse",
+    "dev": "node --watch mcpServer.js",
+    "test": "node test-realistic.js",
+    "test:all": "node test-refactor.js",
+    "test:auth": "node test-auth-flow.js",
+    "test:comprehensive": "node test-comprehensive.js",
+    "test:endpoints": "node test-comprehensive.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.9.0",
+    "commander": "^13.1.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "author": "Nbta Development Team",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "nbta",
+    "e-commerce",
+    "api",
+    "claude",
+    "ai-tools",
+    "complete-coverage",
+    "enterprise-features",
+    "loyalty-system",
+    "rewards-program",
+    "wallet-payments",
+    "influencer-platform",
+    "points-system",
+    "tier-management",
+    "tokenized-payments",
+    "dynamic-auth",
+    "auto-refresh",
+    "full-functionality"
+  ]
+}
